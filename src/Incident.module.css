@@ -1,0 +1,50 @@
+.incidentListContainer { 
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+}
+.incidentCard { 
+  border: 1px solid #4a4a4a;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px; 
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+  text-align: left;
+  box-sizing: border-box;
+  flex: 1 1 calc(33.333% - 20px);
+  min-width: 300px;
+}
+.incidentCard h3 {
+  margin-top: 0;
+  color: #747bff;
+  border-bottom: 1px solid #4a4a4a;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+.incidentCard p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+.incidentCard strong {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.deleteButton {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.deleteButton:hover {
+  background-color: #c9302c;
+}

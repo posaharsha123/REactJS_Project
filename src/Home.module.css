@@ -1,0 +1,40 @@
+.headerContainer {
+  width: 100%;
+  background-color: #007bff;
+  padding: 15px 30px;
+  border-radius: 0; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.navLinks {
+  display: flex;
+  gap: 20px;
+}
+.navLinks a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.navLinks a:hover {
+  text-decoration: underline;
+}
+.mainContent {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+  padding-top: 70px; 
+}
+.welcomeMessage {
+  color: white; 
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0;
+}
