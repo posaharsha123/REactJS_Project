@@ -1,16 +1,18 @@
 import React, { useState, useEffect } from 'react';
+import axios from 'axios'; // 1. Import axios
+
 function Welcome({ user, time }) {
   const [joke, setJoke] = useState('');
+
   useEffect(() => {
     async function fetchJoke() {
       try {
-        const response = await fetch('https://icanhazdadjoke.com/', {
+        const response = await axios.get('https://icanhazdadjoke.com/', {
           headers: {
             Accept: 'application/json',
           },
         });
-        const data = await response.json();
-        setJoke(data.joke);
+        setJoke(response.data.joke);
       } catch (error) {
         console.error('Failed to fetch joke:', error);
         setJoke('Could not fetch a joke right now, sorry!');
